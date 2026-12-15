@@ -3,14 +3,14 @@
     {
       "l": "Paytm (One97)",
       "v": "₹1,342",
-      "d": "12 Jul'26 · STALE — refresh pending (no Dec quote found)"
+      "d": "12 Jul'26 · near 52-wk high",
+      "chg": "+5% day",
+      "dir": "up"
     },
     {
       "l": "PB Fintech",
-      "v": "₹1,233",
-      "d": "11 Dec'26 ≈ · −38% over 1 yr · 52-wk ₹916–1,964",
-      "chg": "IRDAI commission-cap overhang",
-      "dir": "down"
+      "v": "₹1,582",
+      "d": "8 Jul'26 · Temasek arm sold 2.2% stake"
     },
     {
       "l": "F-Prime Fintech Index",
@@ -19,22 +19,22 @@
     },
     {
       "l": "Repo rate",
-      "v": "6.00%",
-      "d": "+50 bps on 4 Dec'26 · calibrated tightening"
+      "v": "5.25%",
+      "d": "neutral stance"
     }
   ],
   "stocks": [
     [
       "Paytm (One97)",
-      "₹1,342 (12 Jul — stale)",
+      "₹1,342 (12 Jul)",
       "Payments + lending distribution",
-      "Price refresh pending; rebuilding its wallet fee line as UPI MDR stalls"
+      "Rallying; profitability turn"
     ],
     [
       "PB Fintech",
-      "₹1,233 (11 Dec ≈)",
+      "₹1,582 (8 Jul)",
       "Insurance + credit marketplace",
-      "Fell 36% on IRDAI commission-cap proposal (25 Sep); agent network +1.3L in Q2"
+      "Temasek block deal ₹1,633 cr"
     ],
     [
       "MobiKwik",
@@ -50,39 +50,39 @@
     ],
     [
       "Angel One",
-      "₹388 (8 Dec ≈)",
+      "— SmartAPI",
       "Broking",
-      "Retail-participation proxy; now #2 by NSE actives; MTF-curb exposure"
+      "Retail-participation proxy"
     ],
     [
       "CDSL",
-      "₹1,406 (8 Dec ≈)",
+      "— SmartAPI",
       "Depository",
       "Demat-growth proxy"
     ],
     [
       "CAMS",
-      "₹783 (14 Dec ≈)",
+      "— SmartAPI",
       "MF RTA",
-      "MF-AUM proxy — AUM record ₹88.9 L cr"
+      "MF-AUM proxy"
     ],
     [
       "KFintech",
-      "₹926 (Jul — stale)",
+      "— SmartAPI",
       "RTA + issuer services",
-      "MF + IPO proxy; price refresh pending"
+      "MF + IPO proxy"
     ],
     [
       "Pine Labs",
-      "Listed",
+      "₹252 (14 Nov'25 close, listing day)",
       "Merchant payments",
-      "₹60 cr Q4 profit; Mastercard exited its stake for ₹934 cr (Sep'26)"
+      "2025 listing; update weekly"
     ],
     [
       "Groww",
-      "₹227 (mid-Nov ≈)",
+      "— SmartAPI",
       "Broking + wealth",
-      "Q2 FY27 PAT ₹725 cr; MTF-curb overhang"
+      "2025 listing"
     ]
   ]
 }

@@ -2,27 +2,27 @@
   "tiles": [
     {
       "l": "Bitcoin",
-      "v": "≈$46,900",
-      "d": "14 Dec'26 intraday ≈ (sources range $46.4–47.8k)",
-      "chg": "≈$41k below a year ago; risk-off",
-      "dir": "down"
+      "v": "$63,185",
+      "d": "10 Jul'26 open",
+      "chg": "+2.8% wk",
+      "dir": "up"
     },
     {
       "l": "Ethereum",
-      "v": "≈$1,455",
-      "d": "14 Dec'26 intraday ≈ (range $1,420–1,485)",
-      "chg": "down on the day and month",
-      "dir": "down"
+      "v": "$1,744",
+      "d": "10 Jul'26 open",
+      "chg": "+2.7% wk",
+      "dir": "up"
     },
     {
       "l": "BTC market cap",
-      "v": "≈$0.94 T ≈",
-      "d": "ETH ≈$176B ≈ (price × supply)"
+      "v": "$1.33 T",
+      "d": "ETH $233B"
     },
     {
       "l": "Total crypto mcap",
-      "v": "≈$1.70 T",
-      "d": "14 Dec'26 · vs >$4T 2025 peak · Fear & Greed 6 (Extreme Fear)"
+      "v": "≈$2.4 T",
+      "d": "vs >$4T 2025 peak; Jun'26 worst month in 4 yrs"
     },
     {
       "l": "India tax regime",
@@ -35,15 +35,13 @@
       "2023",
       "2024",
       "2025 peak",
-      "Jul'26",
-      "Dec'26"
+      "Jul'26"
     ],
     "data": [
       1.7,
       3.4,
       4,
-      2.4,
-      1.7
+      2.4
     ]
   },
   "exchanges": [
@@ -68,5 +66,5 @@
       "Oldest Indian brand"
     ]
   ],
-  "context": "14 Dec'26: risk-off mood across crypto — Fear & Greed Index at 6 (Extreme Fear); BTC ≈$41k below its level a year ago (Fortune / Motley Fool / Daily Coins, 14 Dec'26). India: Mochatrade (YC) raised $5.5M for crypto-style perps on US stocks, registered only as a VDA entity — a regulatory grey zone to watch."
+  "context": "Drivers this month: ETF inflows + CLARITY Act sentiment, offset by Middle East conflict (Yahoo Finance, 10 Jul'26)."
 }

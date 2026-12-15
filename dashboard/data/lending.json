@@ -2,29 +2,35 @@
   "tiles": [
     {
       "l": "Bank credit growth",
-      "v": "20.3%",
-      "d": "YoY · fortnight to 30 Nov'26 ✓ — fastest since Apr'24",
-      "chg": "up from 19.1% (Sep'26)",
-      "dir": "up"
+      "p": "30 Sep'26",
+      "v": "19.4%",
+      "chg": "+0.3 pp vs mid-Sep",
+      "dir": "up",
+      "d": "YoY · ₹230 L cr outstanding ✓ RBI",
+      "hero": true
     },
     {
       "l": "Repo rate",
-      "v": "6.00%",
-      "d": "+50 bps on 4 Dec'26 ✓ (after +25 bps Oct'26 to 5.50%) — first hikes since Feb'23 · stance: calibrated tightening",
-      "chg": "cycle reversed",
-      "dir": "up"
+      "p": "7 Oct'26",
+      "v": "5.50%",
+      "chg": "+25 bps",
+      "dir": "down",
+      "d": "first hike since Feb'23 · stance: calibrated tightening ✓",
+      "hero": true
     },
     {
       "l": "Credit–deposit growth gap",
-      "v": "≈350 bps",
-      "d": "credit 20.3% vs deposits 16.8% · C-D ratio 82.9% (record 83.4%, Jun'26) ✓ — funding costs sticky",
-      "chg": "narrowed from >500 bps; RBI eased CRR to relieve funding pressure",
-      "dir": "down"
+      "p": "30 Sep'26",
+      "v": "≈155 bps",
+      "chg": "narrowed from >500 bps",
+      "dir": "up",
+      "d": "credit 19.4% vs deposits 17.8% ✓ RBI",
+      "hero": true
     },
     {
       "l": "FY27 forecasts (RBI)",
-      "v": "GDP 7.5% · CPI ≈5.3%",
-      "d": "Dec'26 MPC: growth ↑ (from 7.1%) ✓; CPI figure ≈ — verify vs RBI statement"
+      "v": "GDP 7.1% · CPI 5.2%",
+      "d": "Oct'26 MPC ✓"
     },
     {
       "l": "System GNPA",
@@ -56,7 +62,7 @@
       "FY26",
       "Jun'26",
       "Sep'26",
-      "Dec'26"
+      "Oct'26"
     ],
     "credit": [
       9.6,
@@ -66,7 +72,7 @@
       16,
       18.6,
       19.4,
-      20.3
+      null
     ],
     "repo": [
       4,
@@ -76,7 +82,7 @@
       5.5,
       5.25,
       5.25,
-      6
+      5.5
     ]
   },
   "gnpa": {
@@ -486,22 +492,27 @@
     "tiles": [
       {
         "l": "Industry GLP",
-        "v": "₹3.25 L cr",
-        "d": "Q2 FY27 (30 Sep'26) · MFIN Micrometer (59th) ✓",
-        "chg": "−4.3% YoY · −1.2% QoQ — bank books shrinking (−33% YoY)",
-        "dir": "down"
+        "p": "Jun'26",
+        "v": "₹3.29 L cr",
+        "chg": "+1.1% QoQ",
+        "dir": "up",
+        "d": "−6.9% YoY · MFIN Micrometer 58th ✓"
       },
       {
         "l": "Quarterly disbursals",
-        "v": "₹56,375 cr",
-        "d": "Q2 FY27 ✓ · −6% YoY"
+        "p": "Q1 FY27",
+        "v": "₹61,718 cr",
+        "chg": "+8.9% YoY",
+        "dir": "up",
+        "d": "MFIN ✓"
       },
       {
         "l": "PAR 31–180",
+        "p": "Jun'26",
         "v": "1.6%",
-        "d": "vs 4.7% a year ago — asset quality fully reset",
-        "chg": "−310 bps YoY",
-        "dir": "up"
+        "chg": "−400 bps YoY",
+        "dir": "up",
+        "d": "from 5.6% a year ago ✓"
       },
       {
         "l": "Peak-to-trough GLP",
@@ -517,8 +528,7 @@
       3.3,
       3.15,
       3.25,
-      3.29,
-      3.25
+      3.29
     ],
     "par": [
       2.1,
@@ -528,7 +538,6 @@
       5.5,
       3.9,
       2,
-      1.6,
       1.6
     ],
     "qlabels": [
@@ -539,8 +548,7 @@
       "Jun'25",
       "Dec'25",
       "Mar'26",
-      "Jun'26",
-      "Sep'26"
+      "Jun'26"
     ]
   },
   "deals": [
@@ -628,7 +636,7 @@
         [
           "Depositors (via banks)",
           "The cheapest funding in the chain — CASA at 30–43% of bank books",
-          "Why the deposit war (credit 20.3% vs deposits 16.8%, C-D ratio 82.9%) is THE constraint on credit growth right now"
+          "Why the deposit war (C-D gap >500bps) is THE constraint on credit growth right now"
         ],
         [
           "Debt markets & MFs",
@@ -644,7 +652,7 @@
     },
     {
       "n": "2 · Balance-Sheet Lenders",
-      "rev": "System credit ₹234 L cr (30 Nov'26)",
+      "rev": "System credit ₹213.8 L cr (May'26)",
       "prof": "System GNPA ≈2.3% — best in decades",
       "cos": [
         [
@@ -798,11 +806,6 @@
       "Oct 2026",
       "Repo hiked 25 bps to 5.50%; stance to calibrated tightening",
       "First hike since Feb'23. CPI is seen near 5.8% over the next three quarters. Expect external-benchmark loans to reprice first and H2 FY27 credit growth to cool from 19%."
-    ],
-    [
-      "Dec 2026",
-      "RBI hikes repo another 50 bps to 6.00% (4 Dec) — second hike in two months; credit growth 20.3%",
-      "First hikes since Feb 2023. Credit growth hit 20.3% (Nov) — fastest since Apr'24 — so NBFC funding costs reprice upward just as bank-to-NBFC credit demand peaks. RBI also eased daily CRR to relieve bank funding pressure. The margin tailwind of FY26 is now a headwind to watch."
     ]
   ],
   "lenders": [

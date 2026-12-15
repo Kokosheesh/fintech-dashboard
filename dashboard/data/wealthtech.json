@@ -2,31 +2,30 @@
   "tiles": [
     {
       "l": "MF industry AUM",
-      "v": "₹88.89 L cr",
-      "d": "record · Nov'26 ✓ · AMFI (Oct'26: ₹83.39 L cr) — mark-to-market led",
-      "chg": "+6.6% MoM",
-      "dir": "up"
+      "p": "Sep'26",
+      "v": "₹82.64 L cr",
+      "chg": "−5.1% MoM",
+      "dir": "down",
+      "d": "quarter-end debt outflows ≈₹1.83 L cr ✓ AMFI",
+      "hero": true
     },
     {
       "l": "Monthly SIP inflow",
-      "v": "₹31,965 cr",
-      "d": "Nov'26 ✓ · AMFI · Oct'26 ₹32,160 cr · all-time high ₹32,297 cr (Aug'26)",
-      "chg": "flat-to-slightly down MoM",
-      "dir": "down"
-    },
-    {
-      "l": "Net equity MF inflows",
-      "v": "₹6,929 cr",
-      "d": "Nov'26 ✓ · −79% vs Oct'26 (₹32,994 cr)",
-      "chg": "69th straight positive month; gold/silver ETFs took ₹18,355 cr",
-      "dir": "down"
+      "p": "Sep'26",
+      "v": "₹32,490 cr",
+      "chg": "record",
+      "dir": "up",
+      "d": "equity funds +₹38,307 cr net ✓ AMFI",
+      "hero": true
     },
     {
       "l": "NSE active clients",
-      "v": "4.69 cr",
-      "d": "Nov'26 ✓ NSE · net adds slowed to +1.45L (Oct: +6.15L)",
-      "chg": "Groww 29.54% share; Angel One now #2",
-      "dir": "up"
+      "p": "Sep'26",
+      "v": "4.61 cr",
+      "chg": "+1.6 L MoM",
+      "dir": "up",
+      "d": "Groww 29.16% · Zerodha 14.73% · Angel 14.65% ✓",
+      "hero": true
     },
     {
       "l": "Demat accounts",
@@ -120,27 +119,27 @@
   "brokers": [
     [
       "Groww (Billionbrains)",
-      "₹227 (mid-Nov ≈)",
-      "1.38 cr ✓ Nov'26",
-      "29.54% ✓ Nov'26",
-      "Q2 FY27 rev ₹1,502 cr · PAT ₹725 cr ✓",
-      "Listed Nov'25; took ~half of Oct'26 net adds. F&O now ~45% of revenue (from 57% a yr ago) as MTF/commodities grow — but MTF (10% of income) is the SEBI-curb overhang"
+      "₹208 · 62.7 (13 Jul)",
+      "1.30 cr ✓",
+      "29%+ ✓Aug'26",
+      "₹2,083 cr",
+      "Listed Nov'25; share still climbing (+8.7L actives in 2026 — most of any broker)"
     ],
     [
       "Zerodha",
       "unlisted",
-      "0.68 cr ✓",
-      "≈14.5%",
+      "0.69 cr ✓",
+      "15.1%",
       "≈₹4,700 cr FY24 ≈",
-      "Bootstrapped; slipped to #3 behind Angel One in Oct'26; added just +15K in Nov after an Oct decline; still the profit king"
+      "Bootstrapped; F&O-heavy → lost ~10L actives in FY26; still the profit king"
     ],
     [
       "Angel One",
-      "₹388 (8 Dec ≈, post 1:10 split)",
-      "0.70 cr ✓",
-      "14.93% ✓",
+      "₹341 · 34.1",
+      "0.67 cr ✓",
+      "14.7%",
       "₹915 cr",
-      "Overtook Zerodha as #2 in Oct'26 ✓; MTF ≈20% of income — most exposed to the SEBI MTF free-float proposal"
+      "Sales −1.9% TTM — the F&O curbs visible in the P&L"
     ],
     [
       "ICICI Securities",
@@ -186,10 +185,10 @@
   "infra": [
     [
       "CDSL",
-      "₹1,406 (8 Dec ≈)",
+      "₹1,445 · 66.2",
       "₹456 cr",
       "+5.8%",
-      "Duopoly depository; retail-account beta at a monopoly multiple · 10% below 52-wk high"
+      "Duopoly depository; retail-account beta at a monopoly multiple"
     ],
     [
       "NSDL",
@@ -200,7 +199,7 @@
     ],
     [
       "CAMS",
-      "₹783 (14 Dec ≈, +7.5% on the day)",
+      "₹786 · 44.0",
       "₹443 cr",
       "+6.6%",
       "MF RTA duopoly; ROCE 47% — the toll-booth model"
@@ -258,12 +257,6 @@
     ]
   ],
   "startups": [
-    [
-      "Ionic Wealth (Angel One)",
-      "Wealth arm of a listed broker",
-      "₹177 cr raise (Nov'26 ✓)",
-      "AUM quadrupled to ₹16,000 cr in 18 months but avg account barely moved; new money funds an ultra-rich push"
-    ],
     [
       "Dezerv",
       "Affluent wealth mgmt (PMS + bonds + MF)",
@@ -550,11 +543,6 @@
       "FY26",
       "Active clients fall 35 lakh to 4.57 cr — first annual decline since FY23",
       "The measurable outcome: fewer traders, but SIP flows hit records simultaneously — trading shrank, investing didn't. The single most interview-worthy contrast on this tab."
-    ],
-    [
-      "Nov 2026",
-      "SEBI weighs MTF curbs: block fresh margin-funded buying once a stock's MTF holdings hit ~5–10% of free float (unconfirmed — SEBI chief: 'being looked at, no decision')",
-      "The next F&O-style margin event. MTF is ≈20% of Angel One's income and ≈10% of Groww's (Q2 FY27); Jefferies sizes the hit at ~4% of Groww's FY28 earnings. Both stocks sold off 5–7% from highs on the report."
     ]
   ]
 }
