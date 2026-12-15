@@ -1,30 +1,26 @@
 {
   "tiles": [
     {
-      "l": "India fintech Q1'26",
-      "v": "$513 M",
-      "d": "45 rounds · Tracxn",
-      "chg": "+2% YoY $, −54% deals",
+      "l": "India fintech 9M'26",
+      "v": "$2.2 B",
+      "d": "153 rounds · Tracxn ✓",
+      "chg": "+14% YoY $, −41% deals",
       "dir": "up"
     },
     {
-      "l": "Late-stage Q1'26",
-      "v": "$273 M",
-      "d": "Tracxn",
-      "chg": "+126% YoY",
-      "dir": "up"
+      "l": "India fintech YTD (to 8 Dec'26)",
+      "v": "$2.65 B",
+      "d": "181 equity rounds · Tracxn-based tally ≈"
     },
     {
-      "l": "Seed-stage Q1'26",
-      "v": "$25.7 M",
-      "d": "Tracxn",
-      "chg": "−65% YoY",
-      "dir": "down"
+      "l": "New fintech unicorns 9M'26",
+      "v": "3",
+      "d": "mega-rounds concentrating capital · Tracxn ✓"
     },
     {
-      "l": "India tech H1'26 (all)",
-      "v": "$7.2 B",
-      "d": "652 rounds, +12% YoY · Tracxn"
+      "l": "India tech 2026 (all sectors)",
+      "v": "$10.3 B",
+      "d": "Tracxn · YourStory report (Sep'26)"
     },
     {
       "l": "Global fintech 2025",
@@ -38,14 +34,16 @@
       "2022",
       "2023",
       "2024",
-      "2025≈"
+      "2025≈",
+      "2026 YTD≈"
     ],
     "data": [
       8,
       5.7,
       2.1,
       1.9,
-      2
+      2,
+      2.65
     ]
   },
   "q1Compare": {
@@ -65,11 +63,11 @@
   "watch": [
     [
       "Funding barbell",
-      "Capital concentrating late-stage; seed drought — thesis: infra & profitable models get funded"
+      "9M'26: $ +14% but deal count −41% — capital concentrating in mega-rounds; Q3 totals conflict across sources ($1.3B–$2.9B ≈) depending on how the largest round is counted"
     ],
     [
       "IPO window open",
-      "16 fintech IPOs globally in 2025; India: Pine Labs & Groww listed; PhonePe, Razorpay next"
+      "India: Pine Labs & Groww listed; Kissht listed; Moneyview IPO 101.9x subscribed (Sep'26); Fibe IPO (Dec'26, ₹170–179 band); Razorpay SEBI nod + updated DRHP Dec'26 (₹2,700 cr fresh); PhonePe paused since Mar'26, eyeing Feb–Mar'27"
     ],
     [
       "M&A rising",

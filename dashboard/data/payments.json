@@ -2,30 +2,24 @@
   "tiles": [
     {
       "l": "UPI volume",
-      "p": "Sep'26",
-      "v": "24.07 B",
-      "chg": "+23% YoY",
-      "dir": "up",
-      "d": "daily average a record 802 M ✓ NPCI",
-      "hero": true
+      "v": "24.72 B",
+      "d": "record 824M/day avg ✓ · NPCI · Oct'26 monthly peak 25.47 B",
+      "chg": "+21% YoY · −2.9% MoM (30 vs 31 days)",
+      "dir": "up"
     },
     {
       "l": "UPI value",
-      "p": "Sep'26",
-      "v": "₹29.37 L cr",
+      "v": "₹31.13 L cr",
+      "d": "NPCI ✓ · Oct'26 record ₹31.53 L cr",
       "chg": "+18% YoY",
-      "dir": "up",
-      "d": "₹97,913 cr a day ✓ NPCI",
-      "hero": true
+      "dir": "up"
     },
     {
       "l": "PhonePe + Google Pay share",
-      "p": "Sep'26",
-      "v": "77.8%",
-      "chg": "−4.1 pp YoY",
-      "dir": "down",
-      "d": "45.57% + 32.23% ✓ NPCI app-wise",
-      "hero": true
+      "v": "77.4%",
+      "d": "Oct'26 ✓ (45.34% + 32.09%) — slide continues",
+      "chg": "−8pp from Oct'24 peak (85.1%)",
+      "dir": "down"
     },
     {
       "l": "UPI merchant charge",
@@ -35,7 +29,7 @@
     {
       "l": "30% share-cap deadline",
       "v": "31 Dec 2026",
-      "d": "NPCI · measured on a rolling 3-month basis"
+      "d": "NPCI weighing a third extension (unconfirmed, ≈ shorter than 2 yrs) — tied to the stalled MDR rollout"
     },
     {
       "l": "UPI FY26 total",
@@ -44,8 +38,8 @@
     },
     {
       "l": "Razorpay IPO",
-      "v": "DRHP filed",
-      "d": "confidential, Jun'26 · ₹5–6k cr issue ✓"
+      "v": "SEBI nod ✓",
+      "d": "updated DRHP filed Dec'26 · ₹2,700 cr fresh + OFS · reported listing Feb'27 earliest ≈ · target ≈$5B (vs $9.2B mark)"
     }
   ],
   "pay": {
@@ -112,7 +106,9 @@
       22.72,
       23.66,
       24.51,
-      24.07
+      24.07,
+      25.47,
+      24.72
     ],
     "val": [
       6.06,
@@ -177,7 +173,9 @@
       28.92,
       30.2,
       29.82,
-      29.37
+      29.37,
+      31.53,
+      31.13
     ],
     "estFrom": 49,
     "estTo": 57,
@@ -221,27 +219,37 @@
         62,
         45.57,
         32.23
+      ],
+      [
+        63,
+        45.34,
+        32.09
+      ],
+      [
+        64,
+        45.3,
+        32.1
       ]
     ],
     "latest": {
-      "m": "Sep'26",
-      "volB": 24.07,
-      "valL": 29.37
+      "m": "Nov'26",
+      "volB": 24.72,
+      "valL": 31.13
     },
     "apps": [
       {
         "n": "PhonePe",
-        "volPct": 45.57,
+        "volPct": 45.34,
         "valPct": 50
       },
       {
         "n": "Google Pay",
-        "volPct": 32.23,
+        "volPct": 32.09,
         "valPct": 34
       },
       {
         "n": "Paytm",
-        "volPct": 8.1,
+        "volPct": 7.96,
         "valPct": 5.5
       },
       {
@@ -276,7 +284,7 @@
       },
       {
         "n": "Others",
-        "volPct": 4.1,
+        "volPct": 4.61,
         "valPct": 4.6
       }
     ],
@@ -332,7 +340,7 @@
         "−₹1,210 cr ✓Tracxn (−32%)<br><span class='fn'>one-off redomicile tax; gross profit ₹1,277 cr</span>",
         "private — no quarterly",
         "≈28–32% online PA (value) ≈",
-        "DRHP filed Jun'26 ✓ — ₹5-6k cr IPO targeted end-2026; last mark $9.2B",
+        "SEBI nod Nov'26 ✓; updated DRHP Dec'26 (₹2,700 cr fresh + OFS; H1 FY27 rev ₹2,408 cr, net loss ₹170 cr ✓) — listing Feb'27 earliest ≈; target ≈$5B vs $9.2B last mark",
         "SMBs & startups → moving upmarket to enterprise; strong developer/freelancer wedge"
       ],
       [
@@ -452,7 +460,7 @@
         12.6,
         "₹2,850 cr TTM",
         36.5,
-        "Jan 19, 2023 · marked $14.5B Oct'25 · IPO approved by SEBI, delayed on market conditions ✓Sep'26",
+        "Jan 19, 2023 · marked $14.5B Oct'25 · IPO approved by SEBI; paused since Mar'26 on market volatility, now eyeing Feb–Mar'27 as a pure OFS ✓Dec'26",
         202510,
         700,
         5.5,

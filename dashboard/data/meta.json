@@ -1,12 +1,16 @@
 {
-  "lastUpdated": "28 Oct 2026",
-  "lastUpdatedISO": "2026-10-28",
-  "updatedBy": "manual",
+  "lastUpdated": "15 Dec 2026",
+  "lastUpdatedISO": "2026-12-15",
+  "updatedBy": "manual (Dec refresh)",
   "tabs": [
     {
       "id": "payments",
       "name": "Payments",
       "srcs": [
+        [
+          "Nov'26 UPI (Zeebiz, NPCI)",
+          "https://www.zeebiz.com/india/news-upi-transactions-november-2026-24-72-billion-transactions-406248"
+        ],
         [
           "Sep'26 UPI (Outlook Money)",
           "https://www.outlookmoney.com/banking/upi-processes-2407-billion-transactions-worth-rs-2937-lakh-crore-in-september"
@@ -49,6 +53,18 @@
       "id": "lending",
       "name": "Lending & Credit",
       "srcs": [
+        [
+          "Dec'26 MPC (The Statesman)",
+          "https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html"
+        ],
+        [
+          "Credit 30 Nov'26 (AIR News, RBI)",
+          "https://www.airnews.in/articles/5151f302fa-rbi-reports-india-s-bank-credit-jumps-20-3-to-234-lakh-crore-in-november"
+        ],
+        [
+          "MFIN Micrometer Q2 FY27 (SMEStreet)",
+          "https://smestreet.in/infocus/mfin-micrometer-report-microfinance-industry-q2-fy27-12876588"
+        ],
         [
           "Credit 30 Sep'26 (Business Standard)",
           "https://www.business-standard.com/industry/banking/bank-credit-rises-19-4-in-september-rbi-rate-hike-may-slow-growth-in-h2-126101501482_1.html"
@@ -98,6 +114,14 @@
       "name": "WealthTech",
       "srcs": [
         [
+          "AMFI Nov'26 (Social News XYZ)",
+          "https://www.socialnews.xyz/2026/12/10/mutual-fund-industry-aum-climbs-to-record-rs-88-9-lakh-crore-in-nov-amfi-data/"
+        ],
+        [
+          "NSE brokers Nov'26 (Entrackr)",
+          "https://entrackr.com/news/groww-adds-nearly-96k-active-clients-in-november-sahi-clocks-12-monthly-growth-12875028"
+        ],
+        [
           "AMFI Sep'26 (Equentis)",
           "https://www.equentis.com/blog/amfi-september-data-2026-mutual-fund-aum-falls-5-1-to-%E2%82%B982-64-lakh-crore-sip-inflows-hit-record-%E2%82%B932490-crore/"
         ],
@@ -133,22 +157,22 @@
     }
   ],
   "brief": {
-    "asOf": "28 Oct 2026",
+    "asOf": "15 Dec 2026",
     "items": [
       {
         "tab": "payments",
         "tag": "Payments",
-        "text": "UPI's September dip is the calendar — daily volume set a record at 802 M. The real story is the 0.4% merchant charge on P2M payments above ₹2,000: announced 15 Sep, survived a stay plea in the Supreme Court, then deferred two days before launch with no new date. Until it returns, UPI's zero-MDR economics stand."
+        "text": "UPI set a record 824 M payments a day in November, though the 24.72 B monthly total slipped from October's 25.47 B peak on a shorter month; value reached ₹31.13 L cr. The 30% app cap bites on 31 Dec — PhonePe and Google Pay still hold 77.4% — and NPCI is reportedly weighing a third extension tied to the stalled merchant charge."
       },
       {
         "tab": "lending",
         "tag": "Lending",
-        "text": "The RBI hiked the repo rate 25 bps to 5.50% on 7 Oct — the first hike since Feb'23 — with CPI seen near 5.8% over the next three quarters. Credit still grew 19.4%, but deposits at 17.8% have nearly closed the gap that defined 2026. Expect loan growth to cool in H2."
+        "text": "The RBI hiked again on 4 Dec — 50 bps to 6.00%, its second hike in two months — and lifted its FY27 growth forecast to 7.5%. Bank credit growth accelerated to 20.3% (30 Nov), the fastest since April 2024, against 16.8% deposit growth. Microfinance has turned: PAR 31–180 fell to 1.6%, though the loan book is still 4.3% smaller than a year ago."
       },
       {
         "tab": "wealthtech",
         "tag": "Wealth",
-        "text": "SIPs hit another record at ₹32,490 cr while industry AUM fell 5.1% — quarter-end debt redemptions of about ₹1.83 L cr, not retail flight. Groww holds 29% of NSE active clients; Angel One is 36k clients short of overtaking Zerodha for second."
+        "text": "MF industry AUM hit a record ₹88.89 L cr on market gains, but net equity inflows fell 79% to ₹6,929 cr as money rotated into gold and silver ETFs; SIPs held at ₹31,965 cr. Groww holds 29.5% of NSE active clients and Angel One has overtaken Zerodha for second. SEBI's possible curbs on margin trading are the next overhang for both brokers."
       }
     ]
   },
@@ -156,15 +180,15 @@
     "payments": [
       {
         "label": "UPI monthly",
-        "asOf": "2026-09-30",
-        "shown": "Sep'26",
+        "asOf": "2026-11-30",
+        "shown": "Nov'26",
         "cadenceDays": 31,
-        "lagDays": 5
+        "lagDays": 1
       },
       {
         "label": "App shares",
-        "asOf": "2026-09-30",
-        "shown": "Sep'26",
+        "asOf": "2026-10-31",
+        "shown": "Oct'26",
         "cadenceDays": 31,
         "lagDays": 28
       },
@@ -193,22 +217,22 @@
     "lending": [
       {
         "label": "Bank credit",
-        "asOf": "2026-09-30",
-        "shown": "30 Sep'26",
+        "asOf": "2026-11-30",
+        "shown": "30 Nov'26",
         "cadenceDays": 14,
-        "lagDays": 16
+        "lagDays": 15
       },
       {
         "label": "Policy rate",
-        "asOf": "2026-10-07",
-        "shown": "7 Oct'26",
+        "asOf": "2026-12-04",
+        "shown": "4 Dec'26",
         "cadenceDays": 61,
         "lagDays": 0
       },
       {
         "label": "Microfinance",
-        "asOf": "2026-06-30",
-        "shown": "Jun'26",
+        "asOf": "2026-09-30",
+        "shown": "Sep'26",
         "cadenceDays": 92,
         "lagDays": 75
       },
@@ -223,17 +247,17 @@
     "wealthtech": [
       {
         "label": "AMFI flows",
-        "asOf": "2026-09-30",
-        "shown": "Sep'26",
+        "asOf": "2026-11-30",
+        "shown": "Nov'26",
         "cadenceDays": 31,
-        "lagDays": 12
+        "lagDays": 10
       },
       {
         "label": "Broker clients",
-        "asOf": "2026-09-30",
-        "shown": "Sep'26",
+        "asOf": "2026-11-30",
+        "shown": "Nov'26",
         "cadenceDays": 31,
-        "lagDays": 12
+        "lagDays": 15
       },
       {
         "label": "Prices & P/E",
@@ -246,10 +270,10 @@
     "news": [
       {
         "label": "Latest story",
-        "asOf": "2026-10-27",
-        "shown": "27 Oct'26",
+        "asOf": "2026-12-01",
+        "shown": "1 Dec'26",
         "cadenceDays": 7,
-        "lagDays": 2
+        "lagDays": 14
       }
     ]
   }
